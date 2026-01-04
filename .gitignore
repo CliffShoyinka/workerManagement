@@ -1,0 +1,12 @@
+# Salesforce
+.sfdx/
+.sf/
+.localdevserver/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+*.log
+node_modules/
+
